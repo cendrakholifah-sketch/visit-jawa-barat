@@ -1,0 +1,11 @@
+---
+import Layout from '../layouts/Layout.astro';
+import JawaBaratApp from '../components/JawaBaratApp.svelte';
+import '../styles/global.css';
+---
+
+<Layout>
+  <main id="top">
+    <JawaBaratApp client:load />
+  </main>
+</Layout>
